@@ -1,0 +1,31 @@
+.productCard {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+  max-width: 320px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: rgb(139, 124, 124);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+  gap: 30px;
+}
+.productCard:hover {
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  transform: translateY(-4px);
+  transition: all 0.3s ease;
+}
+
+.productCard h2 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+.productCard img {
+  width: 200px;
+  max-width: 100%;
+  border-radius: 8px;
+}

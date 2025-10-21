@@ -1,0 +1,20 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+header {
+  background-color: #304050;
+  padding: 20px;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  border-radius: 15px;
+}
+header h1 {
+  color: #343a40;
+  font-size: 24px;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}

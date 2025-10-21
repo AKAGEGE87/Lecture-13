@@ -1,0 +1,30 @@
+.productList {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  width: 100%;
+}
+
+@media (max-width: 1084px) {
+  .productList {
+    justify-content: center;
+  }
+  .productCard {
+    flex: 1 1 45%;
+    max-width: 45%;
+  }
+}
+
+@media (max-width: 710px) {
+  .productList {
+    justify-content: center;
+  }
+  .productCard {
+    flex: 1 1 100%;
+    max-width: 90%;
+  }
+}
